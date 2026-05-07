@@ -6,7 +6,7 @@
   <title>5月6號診所規劃說明</title>
   <meta name="description" content="5月6號診所規劃說明整理版逐字稿，依照發言順序整理，保留重點與逐字內容。">
   <meta property="og:title" content="5月6號診所規劃說明">
-  <meta property="og:description" content="整理版逐字稿，依發言順序標註段落標題與重點。">
+  <meta property="og:description" content="整理版逐字稿，依發言順序整理為適合手機閱讀的單欄文件。">
   <meta property="og:type" content="article">
   <style>
     :root {
@@ -19,9 +19,8 @@
       --accent: #0f6b63;
       --accent-soft: #e5f1ef;
       --gold: #a97933;
-      --shadow: 0 18px 50px rgba(42, 35, 25, 0.08);
-      --content: 760px;
-      --side: 280px;
+      --shadow: 0 10px 28px rgba(42, 35, 25, 0.06);
+      --content: 820px;
     }
 
     * { box-sizing: border-box; }
@@ -32,26 +31,23 @@
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
       color: var(--ink);
-      background:
-        linear-gradient(90deg, rgba(15, 107, 99, 0.08) 0, rgba(15, 107, 99, 0.08) 1px, transparent 1px) 0 0 / 84px 84px,
-        var(--paper);
+      background: var(--paper);
       line-height: 1.85;
     }
 
     a { color: inherit; }
 
     .page {
-      width: min(1180px, calc(100% - 40px));
+      width: min(var(--content), calc(100% - 32px));
       margin: 0 auto;
-      padding: 44px 0 72px;
+      padding: 30px 0 64px;
     }
 
     .masthead {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 28px;
-      align-items: end;
-      padding: 44px 0 34px;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      padding: 32px 0 28px;
       border-bottom: 1px solid var(--line);
     }
 
@@ -66,81 +62,35 @@
     h1 {
       margin: 0;
       font-family: "Songti TC", "Noto Serif TC", "PingFang TC", serif;
-      font-size: clamp(2.35rem, 5.2vw, 4.8rem);
-      line-height: 1.08;
+      font-size: 3.1rem;
+      line-height: 1.14;
       letter-spacing: 0;
       font-weight: 800;
     }
 
     .meta {
-      display: grid;
-      gap: 8px;
-      min-width: 210px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
       color: var(--muted);
       font-size: 0.95rem;
     }
 
     .meta span {
       display: flex;
-      justify-content: space-between;
-      gap: 18px;
-      border-bottom: 1px solid rgba(222, 216, 206, 0.85);
-      padding-bottom: 7px;
+      gap: 6px;
+      padding: 2px 0;
     }
 
     .meta strong { color: var(--ink); font-weight: 700; }
 
     .layout {
-      display: grid;
-      grid-template-columns: var(--side) minmax(0, var(--content));
-      gap: 54px;
-      align-items: start;
-      padding-top: 38px;
-    }
-
-    .toc {
-      position: sticky;
-      top: 22px;
-      border-left: 3px solid var(--accent);
-      padding: 4px 0 4px 18px;
-      max-height: calc(100vh - 44px);
-      overflow: auto;
-    }
-
-    .toc h2 {
-      margin: 0 0 14px;
-      font-size: 0.86rem;
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .toc nav {
-      display: grid;
-      gap: 8px;
-    }
-
-    .toc a {
-      display: grid;
-      grid-template-columns: 74px 1fr;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-      font-size: 0.92rem;
-      line-height: 1.42;
-      padding: 7px 0;
-    }
-
-    .toc a:hover { color: var(--accent); }
-
-    .toc span {
-      color: var(--gold);
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
+      padding-top: 28px;
     }
 
     main {
       display: grid;
-      gap: 26px;
+      gap: 20px;
     }
 
     .doc-section {
@@ -148,40 +98,22 @@
       border: 1px solid rgba(222, 216, 206, 0.86);
       border-radius: 8px;
       box-shadow: var(--shadow);
-      padding: clamp(24px, 4.6vw, 42px);
+      padding: 34px;
       scroll-margin-top: 24px;
     }
 
     .section-heading {
       display: grid;
-      gap: 8px;
-      margin-bottom: 24px;
-      padding-bottom: 18px;
+      margin-bottom: 22px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--line);
-    }
-
-    .section-time {
-      width: fit-content;
-      padding: 4px 9px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.86rem;
-      font-weight: 800;
-      font-variant-numeric: tabular-nums;
-      line-height: 1.4;
-    }
-
-    .summary-label {
-      color: #7a4f11;
-      background: #f7ecd9;
     }
 
     h2 {
       margin: 0;
       font-family: "Songti TC", "Noto Serif TC", "PingFang TC", serif;
-      font-size: clamp(1.42rem, 3.6vw, 2.1rem);
-      line-height: 1.35;
+      font-size: 1.62rem;
+      line-height: 1.42;
       letter-spacing: 0;
     }
 
@@ -194,11 +126,11 @@
     }
 
     .points-block {
-      margin: 0 0 26px;
-      padding: 18px 20px;
+      margin: 0 0 24px;
+      padding: 16px 18px;
       border: 1px solid rgba(15, 107, 99, 0.18);
       border-radius: 8px;
-      background: linear-gradient(180deg, rgba(229, 241, 239, 0.9), rgba(255,255,255,0.68));
+      background: rgba(229, 241, 239, 0.82);
     }
 
     ul, ol {
@@ -219,8 +151,7 @@
 
     p {
       margin: 0 0 1.08em;
-      text-align: justify;
-      text-justify: inter-ideograph;
+      text-align: left;
     }
 
     p:last-child { margin-bottom: 0; }
@@ -250,32 +181,33 @@
       margin-top: 8px;
     }
 
-    @media (max-width: 940px) {
-      .page { width: min(100% - 28px, 780px); padding-top: 16px; }
-      .masthead { grid-template-columns: 1fr; gap: 22px; padding-top: 28px; }
-      .meta { max-width: 360px; }
-      .layout { grid-template-columns: 1fr; gap: 28px; }
-      .toc { position: static; max-height: none; border-left: 0; border-top: 3px solid var(--accent); padding: 16px 0 0; }
-      .toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; }
-      .toc a { grid-template-columns: 68px 1fr; font-size: 0.88rem; }
-    }
-
     @media (max-width: 620px) {
-      body { line-height: 1.78; }
-      .page { width: min(100% - 22px, 620px); padding-bottom: 42px; }
-      .masthead { padding-bottom: 24px; }
-      .meta { font-size: 0.9rem; }
-      .toc nav { grid-template-columns: 1fr; }
-      .doc-section { padding: 20px 17px; }
-      .points-block { padding: 15px 16px; }
-      .transcript-block { font-size: 1rem; }
-      p { text-align: left; }
+      body { line-height: 1.8; }
+      .page { width: 100%; padding: 0 0 36px; }
+      .masthead { padding: 24px 18px 20px; }
+      .eyebrow { font-size: 0.88rem; margin-bottom: 10px; }
+      h1 { font-size: 2.18rem; line-height: 1.18; }
+      .meta { gap: 2px 12px; font-size: 0.88rem; }
+      .layout { padding-top: 0; }
+      main { gap: 12px; }
+      .doc-section {
+        border-left: 0;
+        border-right: 0;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 22px 18px 24px;
+      }
+      .section-heading { margin-bottom: 18px; padding-bottom: 13px; }
+      h2 { font-size: 1.28rem; line-height: 1.45; }
+      h3 { font-size: 0.94rem; }
+      .points-block { padding: 14px 15px; margin-bottom: 20px; }
+      .transcript-block { font-size: 1.02rem; }
+      p { margin-bottom: 1em; }
     }
 
     @media print {
       body { background: #fff; }
       .page { width: 100%; padding: 0; }
-      .toc { display: none; }
       .layout { display: block; }
       .doc-section { break-inside: avoid; box-shadow: none; border-color: #ddd; }
     }
@@ -296,33 +228,9 @@
     </header>
 
     <div class="layout">
-      <aside class="toc" aria-label="章節目錄">
-        <h2>章節</h2>
-        <nav>
-          <a href="#section-1"><span>00:00-03:05</span>先談責任：公司不是老闆一個人的事</a>
-<a href="#section-2"><span>03:05-08:55</span>為什麼要重啟：過去成功，但商業模式不能只靠舊東西</a>
-<a href="#section-3"><span>08:55-15:20</span>康匯：從保健食品升級成大健康連鎖產業</a>
-<a href="#section-4"><span>09:30-18:45</span>醫美定位：高級、親切、沒有推銷壓力，但會員會自己想來</a>
-<a href="#section-5"><span>18:45-24:10</span>康沐診所：會員價、內服外用、熟客經營與信任生意</a>
-<a href="#section-6"><span>24:10-34:05</span>一百位創始精英：保留舊資格，但新制度重設</a>
-<a href="#section-7"><span>34:05-44:35</span>四張券與自動複製：用醫美體驗降低推薦阻力</a>
-<a href="#section-8"><span>44:35-52:20</span>診所作為第二會場：VIP 場景、服務場景與雙流量</a>
-<a href="#section-9"><span>52:20-64:35</span>雙創始人機會：診所股東與康沐醫療控股布局</a>
-<a href="#section-10"><span>64:35-71:45</span>股東門檻與權益：50 萬、100 萬、300 萬三種層級</a>
-<a href="#section-11"><span>71:45-75:10</span>跟對方向：從 7000 公尺開始爬，不是從零開始</a>
-<a href="#section-12"><span>75:10-82:15</span>人事調整：董事長退居總顧問，新任董事長承擔管理</a>
-<a href="#section-13"><span>82:15-88:55</span>台北副總與團隊精神：從家人產品見證到重新撐回來</a>
-<a href="#section-14"><span>88:55-96:25</span>修哥接任康沐集團董事長：醫美經驗與會員制成功案例</a>
-<a href="#section-15"><span>總結</span>96:25-101:40｜三種合夥人：策略、管理、業務一起，公司才會成功</a>
-<a href="#section-16"><span>總結</span>101:40-104:20｜現場簽名與意願調查：創始合夥、診所股東分開登記</a>
-<a href="#section-17"><span>總結</span>104:20-105:04｜結尾：六月教育、重新啟動，半年到一年把收入做回來</a>
-<a href="#section-18"><span>總結</span>最後重點總整理</a>
-        </nav>
-      </aside>
       <main>
         <section class="doc-section" id="section-1">
   <div class="section-heading">
-    <span class="section-time">00:00-03:05</span>
     <h2>先談責任：公司不是老闆一個人的事</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>董事長先從近期風波、公司責任與對會員的抱歉開始。</li><li>他強調「有會員才有公司」，公司若沒有保護好，就會影響很多專職與投入時間、人脈的人。</li><li>他說自己其實可以選擇躺平，但因為責任，所以要把公司重新做起來。</li></ul></div>
@@ -330,7 +238,6 @@
 </section>
 <section class="doc-section" id="section-2">
   <div class="section-heading">
-    <span class="section-time">03:05-08:55</span>
     <h2>為什麼要重啟：過去成功，但商業模式不能只靠舊東西</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>過去靠保健食品、燕窩與疫情期間的康樂富創造過高業績。</li><li>董事長承認跑得快會帶來制度與輔導落後，因此這次要重做制度。</li><li>新公司不是單純改名字，而是要把舊缺點拿掉、優點放大。</li></ul></div>
@@ -338,7 +245,6 @@
 </section>
 <section class="doc-section" id="section-3">
   <div class="section-heading">
-    <span class="section-time">08:55-15:20</span>
     <h2>康匯：從保健食品升級成大健康連鎖產業</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>新公司名稱為「康匯」，「健康的康、匯聚的匯」。</li><li>舊公司康樂富的承諾仍存在；新公司是新的申請、新的註冊、新的制度。</li><li>不是換名字而已，而是從「保健食品」升級到「大健康連鎖產業」。</li><li>大健康內容包含保健品、醫美、預防醫學與抗老管理。</li></ul></div>
@@ -346,7 +252,6 @@
 </section>
 <section class="doc-section" id="section-4">
   <div class="section-heading">
-    <span class="section-time">09:30-18:45</span>
     <h2>醫美定位：高級、親切、沒有推銷壓力，但會員會自己想來</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>市場不缺醫美，缺的是高檔、低壓、價格合理、服務好的醫美。</li><li>會員進診所要像「股東」或「自己人」一樣被招呼。</li><li>不靠硬推銷，靠講座、療程教育與實際效果讓會員自己解鎖。</li><li>董事長強調「自己改善最多，就是最大的廣告」。</li></ul></div>
@@ -354,7 +259,6 @@
 </section>
 <section class="doc-section" id="section-5">
   <div class="section-heading">
-    <span class="section-time">18:45-24:10</span>
     <h2>康沐診所：會員價、內服外用、熟客經營與信任生意</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>康沐診所要做高級、有面子的店。</li><li>會員會有自己的標準價格與會員價格。</li><li>醫美療程與保健產品要互相帶動：外在療程加內在保健。</li><li>董事長強調熟客信任，不做水貨、不稀釋、不騙客人。</li><li>核心概念是「不銷而銷」。</li></ul></div>
@@ -362,7 +266,6 @@
 </section>
 <section class="doc-section" id="section-6">
   <div class="section-heading">
-    <span class="section-time">24:10-34:05</span>
     <h2>一百位創始精英：保留舊資格，但新制度重設</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>第一批先邀請一百位「創始精英」。</li><li>舊資格、聘階、保留業績可轉過來，但新公司制度會重新規範。</li><li>新人對外以「三口」為基本上限，不再走過去多口數模式。</li><li>核心話術是「三口、四條線、五代」。</li></ul></div>
@@ -370,7 +273,6 @@
 </section>
 <section class="doc-section" id="section-7">
   <div class="section-heading">
-    <span class="section-time">34:05-44:35</span>
     <h2>四張券與自動複製：用醫美體驗降低推薦阻力</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>創始精英每人有四張券，三個月內可推薦四位新人。</li><li>新人用券加入，可維持優惠價，並加送醫美療程。</li><li>如果第一次體驗不滿意，董事長表示可以再安排一次，因為對服務有信心。</li><li>透過 100 人 x 4 人 x 再複製的方式，快速形成組織成長。</li></ul></div>
@@ -378,7 +280,6 @@
 </section>
 <section class="doc-section" id="section-8">
   <div class="section-heading">
-    <span class="section-time">44:35-52:20</span>
     <h2>診所作為第二會場：VIP 場景、服務場景與雙流量</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>康匯不是只靠產品，而是用「產品、服務、場景、專業」形成循環。</li><li>診所可成為 VIP 洽談空間，比一般會員中心更有面子。</li><li>診所有流進來的客人，也要有流下來、留下來的流量。</li><li>前台與服務品質會高標準，第一印象是關鍵。</li></ul></div>
@@ -386,7 +287,6 @@
 </section>
 <section class="doc-section" id="section-9">
   <div class="section-heading">
-    <span class="section-time">52:20-64:35</span>
     <h2>雙創始人機會：診所股東與康沐醫療控股布局</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>除了一百位創始精英，另有診所「創始股東」機會。</li><li>不是因為公司缺錢，而是讓少數人有診所股東身分、資源與頭銜。</li><li>診所未來可能走現金分紅，或整體打包上市。</li><li>診所股東能取得身分、股權、免費療程額度、公關體驗券與高端客戶轉介機會。</li></ul></div>
@@ -394,7 +294,6 @@
 </section>
 <section class="doc-section" id="section-10">
   <div class="section-heading">
-    <span class="section-time">64:35-71:45</span>
     <h2>股東門檻與權益：50 萬、100 萬、300 萬三種層級</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>診所股東暫定有三種額度：50 萬、100 萬、300 萬。</li><li>50 萬偏身分型股東；100 萬保留增資資格；300 萬可能對應董監事資格。</li><li>董事長多次強調：公司不缺錢，這是給會員與核心夥伴的機會。</li><li>股東不是短期退股型投資，而是長線共創。</li></ul></div>
@@ -402,7 +301,6 @@
 </section>
 <section class="doc-section" id="section-11">
   <div class="section-heading">
-    <span class="section-time">71:45-75:10</span>
     <h2>跟對方向：從 7000 公尺開始爬，不是從零開始</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>董事長把這次重啟比喻成從 7000 公尺開始攻頂，不是從零開始。</li><li>康匯已有會員、資金、經驗與團隊，只差重新整合。</li><li>診所要做兩百坪以上旗艦店，設備、消防、醫療法規都要專業。</li><li>台北、台中先行，長期六都布局。</li></ul></div>
@@ -410,7 +308,6 @@
 </section>
 <section class="doc-section" id="section-12">
   <div class="section-heading">
-    <span class="section-time">75:10-82:15</span>
     <h2>人事調整：董事長退居總顧問，新任董事長承擔管理</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>董事長暫時卸任董事長職務，但仍在公司，轉為總顧問／總裁角色。</li><li>David 會接任董事長，負責內部運作與系統整合。</li><li>董事長強調自己會比以前更認真，只是角色調整。</li><li>公司主管的核心任務是服務，不是享受頭銜。</li></ul></div>
@@ -418,7 +315,6 @@
 </section>
 <section class="doc-section" id="section-13">
   <div class="section-heading">
-    <span class="section-time">82:15-88:55</span>
     <h2>台北副總與團隊精神：從家人產品見證到重新撐回來</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>台北公司會搬遷，5 月 15 日後不再去舊台北公司領貨。</li><li>侯總益加入台北副總角色，談到家人使用產品後的見證與對公司的信任。</li><li>楊玉翔加入公司協助，分享陪董事長走過低潮與八天七夜祈福的過程。</li><li>董事長再次強調「服務大家」與「再創高峰」。</li></ul></div>
@@ -426,7 +322,6 @@
 </section>
 <section class="doc-section" id="section-14">
   <div class="section-heading">
-    <span class="section-time">88:55-96:25</span>
     <h2>修哥接任康沐集團董事長：醫美經驗與會員制成功案例</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>修哥被聘請擔任未來康沐診所／康沐集團董事長。</li><li>他有二十多年會員模式與醫美投資經驗。</li><li>他分享自己從直銷商轉成醫美診所老闆，身分、人脈與格局都提升。</li><li>他認為醫美診所身分非常好用，可帶動組織、業績與高端人脈。</li></ul></div>
@@ -434,31 +329,27 @@
 </section>
 <section class="doc-section" id="section-15">
   <div class="section-heading">
-    <span class="section-time summary-label">總整理</span>
-    <h2>96:25-101:40｜三種合夥人：策略、管理、業務一起，公司才會成功</h2>
+    <h2>三種合夥人：策略、管理、業務一起，公司才會成功</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>董事長提出三種合夥人：策略合夥人、管理合夥人、業務合夥人。</li><li>他自認負責策略與方向，修哥與管理團隊負責落地，前線夥伴負責業務。</li><li>這是他認為任何行業成功的底層邏輯。</li></ul></div>
   <div class="transcript-block"><h3>說明</h3><p class="speaker">董事長：</p><p>以後診所股東相關事情，可以找修哥。這部分專業分工。公司一定會有幾種合夥人。第一種叫戰略合夥人，定目標、定方向。以我過去的經驗，我來幫大家定方向，不要讓方向混亂。</p><p>第二種叫管理合夥人。管理合夥人要有實務經驗、管理經驗，才能快速讓策略落地。第三種是業務合夥人，就是在座各位。你們有了身分、有了資源，就可以創造最好的業績。</p><p>三種合夥人在一起，這家公司會不會成功？會。任何行業都是這樣，這是一個底層邏輯。這一次我們有沒有具備？有。我敢說我是這個行業裡面管策略最強的，因為我經驗最多。不管組織行銷、會員服務，我都實際做過、交出成績單，不是停留在 PPT。這些看起來是 PPT，但對我來講，我會把它變成真的。</p></div>
 </section>
 <section class="doc-section" id="section-16">
   <div class="section-heading">
-    <span class="section-time summary-label">總整理</span>
-    <h2>101:40-104:20｜現場簽名與意願調查：創始合夥、診所股東分開登記</h2>
+    <h2>現場簽名與意願調查：創始合夥、診所股東分開登記</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>現場會有兩張表：一張簽到，一張登記診所創始合夥意願。</li><li>有意願成為診所創始合夥人者，必須也想經營醫美、願意帶客人與貢獻流量。</li><li>這不是單純財務投資，不建議只想被動領利的人參與。</li><li>高雄等其他城市會開，但今年先以台北、台中兩家旗艦店為主。</li></ul></div>
   <div class="transcript-block"><h3>說明</h3><p class="speaker">董事長：</p><p>接下來會先調查大家意願，不是說你寫了就一定有，只是先統計，之後怎麼分配比較好。今天有來的，都可以成為創始合夥，也就是經營這部分的資格轉換，後續會再詳細公布，例如多口怎麼轉換、怎麼排，我們會有比較好的獲利排法。</p><p>樓下等一下會有名單，今天有來的人要簽名。另有一張是，如果你有意願成為診所的創始合夥人，也可以登記。但不是任何人都可以，因為你如果要當診所創始人，必須也想做醫美。你未來要有心去做醫美、帶客人去，貢獻診所流量。</p><p>如果你只是想純利投資，我建議你買 0050。你想買就買、想賣就賣，沒有人管你。這裡最重要的是找到一群跟診所一起成長的合夥人。到時候我們會教專業知識，你除了成為股東，出去講話也要有內容。股東也是要受訓的，受訓完才有辦法帶高端客人，也創造業務分潤。</p><p>有人問高雄可不可以？高雄當然可以，但今年應該開不了。我們今年能開兩家旗艦店已經很辛苦，沒有那麼多人。明年高雄會不會開？正常來講六都都要開，台北、桃園、台中、台南、高雄一定都要開。只是今年先把台北、台中做好。</p></div>
 </section>
 <section class="doc-section" id="section-17">
   <div class="section-heading">
-    <span class="section-time summary-label">總整理</span>
-    <h2>104:20-105:04｜結尾：六月教育、重新啟動，半年到一年把收入做回來</h2>
+    <h2>結尾：六月教育、重新啟動，半年到一年把收入做回來</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>六月會開始創始精英教育，教大家出去講、啟動舊線與開發新人。</li><li>董事長會協助一對一分析舊線如何轉換與排列。</li><li>目標是半年到一年內，幫重啟者達到穩定月收入，菁英可回到百萬以上。</li><li>董事長把這稱為自己的「面子工程」：夥伴成功，就是他的面子。</li></ul></div>
   <div class="transcript-block"><h3>說明</h3><p class="speaker">董事長：</p><p>今天這些內容大家暫時知道就好，也不用急著出去講，因為你現在講也沒用，沒有辦法執行。接下來台北辦公室、人事、場地都會陸續公告。正式通知會有兩個：一個是如果你有意願成為股東，我們會通知你來走合夥協議流程；另一個是會員教育的部分。</p><p>資料做好後，六月份會開課程。針對創始一百位精英，我會教大家如何出去講，如何啟動舊的、開發新的。我會給你一套策略，確保你在重新經營的過程中，可以把舊線怎麼轉換、怎麼排列，甚至可以一對一幫你分析。制度比較細，我會幫大家定位好。</p><p>目標是，我們可以幫助這一批重啟的人，在半年到一年內達到一般領導者三十萬、五十萬的不定月收入；高階菁英可以達到百萬以上。半年之後重回百萬收入，好不好？這就是目標。</p><p>這也是我的面子工程。你們的成功就是我的面子。我現在不需要去算什麼，只要公司成功，我的面子就回來了。你看我會不會很認真把面子找回來？面子找回來，裡子你們有，好不好？</p><p>今天感謝大家參與。樓下有準備餐點，大家可以吃點東西、聊聊天。如果還有不清楚的地方，也可以下來問我。謝謝。</p></div>
 </section>
 <section class="doc-section" id="section-18">
   <div class="section-heading">
-    <span class="section-time summary-label">總整理</span>
     <h2>最後重點總整理</h2>
   </div>
   <div class="points-block"><h3>重點</h3><ul><li>董事長的主軸不是單純開醫美，而是把康匯定位成「大健康連鎖平台」。</li><li>醫美是平台中的重要服務場景，負責創造信任、體驗、會員黏著與高端人脈。</li><li>診所策略主打：高級裝潢、高品質服務、無推銷壓力、會員價格、熟客信任。</li><li>醫美與保健食品要互相帶動，形成「內服外用」與「療程後持續保養」的循環。</li><li>新公司康匯和舊公司康樂富切開；舊承諾保留，新制度重新設計。</li><li>第一波是一百位創始精英，透過三口、四條線、五代的設計，加上四張體驗券推動複製。</li><li>另有診所創始股東機會，主軸不是募資，而是給核心夥伴股東身分、療程體驗、公關券與高端轉介資源。</li><li>診所股東分為 50 萬、100 萬、300 萬層級，偏長線共創，不適合只想短期退股的人。</li><li>公司組織會調整：董事長退居總顧問／總裁，David 接任董事長，修哥擔任康沐診所／集團董事長。</li><li>六月會開始教育與話術訓練，目標是讓第一批重啟者在半年到一年內恢復可觀收入。</li></ul></div>
